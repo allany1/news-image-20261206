@@ -1,0 +1,435 @@
+{
+ "also": [
+  {
+   "n": 12,
+   "source": "SIMPLELIFE.NEWS",
+   "status": "OFFICIAL",
+   "title": "Nvidia delays 10-Q filing"
+  },
+  {
+   "n": 13,
+   "source": "SIMPLELIFE.NEWS",
+   "status": "TODAY",
+   "title": "TSMC breaks ground on 5th Arizona fab"
+  },
+  {
+   "n": 14,
+   "source": "REUTERS",
+   "status": "CONFIRMED",
+   "title": "China tested satellite missile intercept"
+  },
+  {
+   "n": 15,
+   "source": "SIMPLELIFE.NEWS",
+   "status": "OFFICIAL",
+   "title": "Taiwan premier blocks NT$1T spending"
+  },
+  {
+   "n": 16,
+   "source": "SIMPLELIFE.NEWS",
+   "status": "TODAY",
+   "title": "Trump warns of 300% tariffs"
+  },
+  {
+   "n": 17,
+   "source": "SIMPLELIFE.NEWS",
+   "status": "TODAY",
+   "title": "US stocks go 23-hour trading"
+  },
+  {
+   "n": 18,
+   "source": "REUTERS",
+   "status": "OFFICIAL",
+   "title": "Hegseth seeks $1.5T Pentagon budget"
+  },
+  {
+   "n": 19,
+   "source": "JIST FEED",
+   "status": "CONFIRMED",
+   "title": "Gaza floods swamp 20,000 tents"
+  },
+  {
+   "n": 20,
+   "source": "JIST FEED",
+   "status": "OFFICIAL",
+   "title": "India's mehndi joins UNESCO list"
+  },
+  {
+   "n": 21,
+   "source": "UN · MANILA TIMES",
+   "status": "OFFICIAL",
+   "title": "Record 1.5M displaced in Haiti"
+  },
+  {
+   "n": 22,
+   "source": "UN NEWS",
+   "status": "OFFICIAL",
+   "title": "UN condemns West Bank church attacks"
+  },
+  {
+   "n": 23,
+   "source": "UN NEWS",
+   "status": "OFFICIAL",
+   "title": "Indonesia HIV coverage jumps ~50%"
+  },
+  {
+   "n": 24,
+   "source": "REUTERS",
+   "status": "TODAY",
+   "title": "Japan eyes $18.8B household support"
+  },
+  {
+   "n": 25,
+   "source": "DAWN",
+   "status": "OFFICIAL",
+   "title": "Asia-Pacific water use +55% by 2050"
+  },
+  {
+   "n": 26,
+   "source": "MANILA TIMES",
+   "status": "TODAY",
+   "title": "Lula has cancerous skin lesion removed"
+  },
+  {
+   "n": 27,
+   "source": "AP",
+   "status": "TODAY",
+   "title": "Mangione: 'not a hero,' apologises"
+  },
+  {
+   "n": 28,
+   "source": "MANILA TIMES",
+   "status": "TODAY",
+   "title": "US agent critically injures man in Texas"
+  },
+  {
+   "n": 29,
+   "source": "AP",
+   "status": "TODAY",
+   "title": "Corgis in jumpers stroll London"
+  },
+  {
+   "n": 30,
+   "source": "MANILA TIMES",
+   "status": "TODAY",
+   "title": "Jennifer Hudson wows Vatican concert"
+  },
+  {
+   "n": 31,
+   "source": "APEX SPORTS",
+   "status": "TODAY",
+   "title": "Barcelona beat Celta 4-1"
+  },
+  {
+   "n": 32,
+   "source": "REUTERS",
+   "status": "TODAY",
+   "title": "Man Utd beat Coventry 3-1"
+  },
+  {
+   "n": 33,
+   "source": "STRAITS TIMES",
+   "status": "TODAY",
+   "title": "Shark kills surfer at Narooma"
+  },
+  {
+   "n": 34,
+   "source": "RUGBYPASS",
+   "status": "TODAY",
+   "title": "Black Ferns Sevens beat Australia 32-12"
+  },
+  {
+   "n": 35,
+   "source": "CRIC AI",
+   "status": "TODAY",
+   "title": "Canada win CONCACAF women's title"
+  },
+  {
+   "n": 36,
+   "source": "AFP",
+   "status": "TODAY",
+   "title": "Vietnam rail rescue reunites friends"
+  }
+ ],
+ "cards": [
+  {
+   "cat": "CONFLICT",
+   "continent": "Middle East",
+   "n": 1,
+   "region": "Strait of Hormuz",
+   "scene": "jet_sea",
+   "source": "US CENTCOM · AP",
+   "status": "CONFIRMED",
+   "summary": "Jet went down off Oman; pilot in good condition. US probes friendly fire as Iran claims it seized the rescue boat.",
+   "title": "F-16 crashes near Hormuz; drone boat rescues pilot",
+   "why": "A miscalculation risk at the top oil chokepoint."
+  },
+  {
+   "cat": "ENERGY",
+   "continent": "Middle East",
+   "n": 2,
+   "region": "Strait of Hormuz",
+   "scene": "tankers",
+   "source": "IRGC · REUTERS",
+   "status": "TODAY",
+   "summary": "IRGC says five tankers were hit by blasts on a route Tehran calls off-limits; the claim is unverified.",
+   "title": "Five oil tankers catch fire in the Strait of Hormuz",
+   "why": "20M barrels a day pass Hormuz; closure jolts oil."
+  },
+  {
+   "cat": "CONFLICT",
+   "continent": "Middle East",
+   "n": 3,
+   "region": "Saudi Arabia",
+   "scene": "riyadh",
+   "source": "SAUDI COALITION · GULF NEWS",
+   "status": "CONFIRMED",
+   "summary": "Saudi defences downed the drone early Sunday; the coalition then hit two launchers in Sanaa and Dhamar.",
+   "title": "Houthi drone to Riyadh shot down on 3rd night of raids",
+   "why": "Riyadh a nightly target; Yemen's war spills over."
+  },
+  {
+   "cat": "DISASTER",
+   "continent": "Asia",
+   "n": 4,
+   "region": "Fujian, China",
+   "scene": "tunnel",
+   "source": "XINHUA · AP",
+   "status": "OFFICIAL",
+   "summary": "A tyre fire spread to plastic cargo in Fujian's Jikeng tunnel; a bus was trapped behind the blaze. 10 hurt.",
+   "title": "26 killed as truck fire traps bus in China tunnel",
+   "why": "The deadliest road-tunnel fire in years."
+  },
+  {
+   "cat": "ATTACK",
+   "continent": "Asia",
+   "n": 5,
+   "region": "Balochistan, Pakistan",
+   "scene": "mine",
+   "source": "PAKISTAN ARMY · AP",
+   "status": "OFFICIAL",
+   "summary": "Baloch gunmen stormed the Reko Diq camp; all 7 attackers were killed. Victims include 1 Australian and 2 South Africans.",
+   "title": "8 workers killed in attack on Pakistan gold mine",
+   "why": "Foreign staff at a flagship mine are now targets."
+  },
+  {
+   "cat": "ELECTION",
+   "continent": "Africa",
+   "n": 6,
+   "region": "The Gambia",
+   "scene": "marbles",
+   "source": "IEC · ALKAMBA TIMES",
+   "status": "OFFICIAL",
+   "summary": "With 18.87% counted, Barrow has 49.04%; Darboe 29.81%. Official results due Sunday; 1,146,474 registered.",
+   "title": "Barrow leads Gambia count with 49.04% of votes",
+   "why": "A third term tests Gambia's young democracy."
+  },
+  {
+   "cat": "SEA",
+   "continent": "Asia",
+   "n": 7,
+   "region": "South China Sea",
+   "scene": "watercannon",
+   "source": "REUTERS",
+   "status": "CONFIRMED",
+   "summary": "Beijing says its coast guard fired on a Philippine vessel near a research ship; Manila calls it coercive.",
+   "title": "China water-cannons Philippine ship in disputed sea",
+   "why": "The sea flashpoint flares; the US condemned it."
+  },
+  {
+   "cat": "ECONOMY",
+   "continent": "North America",
+   "n": 8,
+   "region": "United States",
+   "scene": "jobs",
+   "source": "US BLS · JIST FEED",
+   "status": "OFFICIAL",
+   "summary": "Payrolls fell against a +90,000 forecast; jobless rate dipped to 4.0% only as fewer people looked for work.",
+   "title": "US sheds 6,000 jobs in November, missing +90,000 forecast",
+   "why": "A weak jobs print scrambles the Fed's rate path."
+  },
+  {
+   "cat": "MARKETS",
+   "continent": "North America",
+   "n": 9,
+   "region": "Global markets",
+   "scene": "bitcoin",
+   "source": "SIMPLELIFE.NEWS",
+   "status": "TODAY",
+   "summary": "The slide extends a rout that has wiped out this year's gains; traders eye the Fed's 9 December decision.",
+   "title": "Bitcoin sinks below $42,000 for first time in 3 years",
+   "why": "Crypto's 3-year low rattles markets on edge."
+  },
+  {
+   "cat": "WAR",
+   "continent": "Europe",
+   "n": 10,
+   "region": "Ukraine",
+   "scene": "battlefield",
+   "source": "MI6 · REUTERS",
+   "status": "OFFICIAL",
+   "summary": "MI6 chief Blaise Metreweli put the toll on the record; Kyiv says Moscow's losses keep mounting.",
+   "title": "MI6: 600,000+ Russian troops killed in Ukraine war",
+   "why": "Russia's losses, stated on the record by MI6."
+  },
+  {
+   "cat": "JUSTICE",
+   "continent": "North America",
+   "n": 11,
+   "region": "Texas, US",
+   "scene": "base",
+   "source": "US ARMY · AP",
+   "status": "OFFICIAL",
+   "summary": "Nidal Hasan, who killed 13 at Fort Hood in 2009, was shot by a firing squad, the first since 1961.",
+   "title": "Fort Hood gunman executed by firing squad after 17 years",
+   "why": "The military's first execution in 65 years."
+  }
+ ],
+ "continents": 6,
+ "date_label": "Sunday 6 December 2026",
+ "edition": "20261206",
+ "excluded": [
+  "Trump Reagan Library speech (4 Dec)",
+  "Mercosur Lula-Milei clash (4 Dec)",
+  "Europa Clipper flyby (3 Dec)",
+  "Serbia NIS waiver (3 Dec)",
+  "Pennsylvania measles 1,771 (2 Dec)",
+  "Coca-Cola-Regal deal (2 Dec)"
+ ],
+ "kicker": "Hormuz ablaze, Riyadh under fire, a tunnel tragedy in China — and Gambia counts its marbles.",
+ "map_pins": [
+  {
+   "n": 1,
+   "x": 340,
+   "y": 78
+  },
+  {
+   "n": 2,
+   "x": 330,
+   "y": 92
+  },
+  {
+   "n": 3,
+   "x": 312,
+   "y": 82
+  },
+  {
+   "n": 4,
+   "x": 408,
+   "y": 72
+  },
+  {
+   "n": 5,
+   "x": 360,
+   "y": 80
+  },
+  {
+   "n": 6,
+   "x": 216,
+   "y": 96
+  },
+  {
+   "n": 7,
+   "x": 425,
+   "y": 92
+  },
+  {
+   "n": 8,
+   "x": 95,
+   "y": 48
+  },
+  {
+   "n": 9,
+   "x": 38,
+   "y": 60
+  },
+  {
+   "n": 10,
+   "x": 272,
+   "y": 40
+  },
+  {
+   "n": 11,
+   "x": 68,
+   "y": 72
+  }
+ ],
+ "mini_scenes": [
+  {
+   "label": "Marble vote",
+   "n": 6,
+   "scene": "marbles_mini"
+  },
+  {
+   "label": "Corgis",
+   "n": 29,
+   "scene": "corgi_mini"
+  },
+  {
+   "label": "4-1 Barca",
+   "n": 31,
+   "scene": "football_mini"
+  },
+  {
+   "label": "Shark",
+   "n": 33,
+   "scene": "shark_mini"
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Russian troops killed in Ukraine, MI6 says",
+   "ref": 10,
+   "value": "600,000+"
+  },
+  {
+   "label": "killed in China's Fujian tunnel fire",
+   "ref": 4,
+   "value": "26"
+  },
+  {
+   "label": "Barrow's Gambia share, 18.87% counted",
+   "ref": 6,
+   "value": "49.04%"
+  },
+  {
+   "label": "Bitcoin falls below, first time in 3 years",
+   "ref": 9,
+   "value": "$42,000"
+  },
+  {
+   "label": "US jobs lost in November",
+   "ref": 8,
+   "value": "6,000"
+  },
+  {
+   "label": "displaced in Haiti, a UN record",
+   "ref": 21,
+   "value": "1.5M"
+  }
+ ],
+ "timeline": [
+  {
+   "text": "Gambia: Barrow takes 38.58% in Banjul's three seats",
+   "time": "00:38"
+  },
+  {
+   "text": "Gambia count hits 18.87%; Barrow on 49.04%",
+   "time": "03:00"
+  },
+  {
+   "text": "Reuters: China water-cannons Philippine vessel",
+   "time": "03:21"
+  },
+  {
+   "text": "Saudi defences down Houthi drone bound for Riyadh",
+   "time": "06:40"
+  },
+  {
+   "text": "IRGC: five tankers ablaze in the Strait of Hormuz",
+   "time": "08:37"
+  }
+ ],
+ "total": 36,
+ "weekday": "Sunday"
+}
